@@ -1,0 +1,15 @@
+{
+  "id": "norton-threshold-differences",
+  "revision": 2,
+  "problem_ids": ["norton-threshold-differences"],
+  "topic": "The gap for strict crossings of 2 by ordinary and inverse-power-perturbed products over consecutive primes",
+  "title": "Beri and Zelinsky's questions on the Norton and Kalita–Saikia thresholds",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer Beri and Zelinsky's Questions 5 and 6 (arXiv:2505.08160v2, §2, p. 8): the Norton threshold length exceeds the Kalita–Saikia length for every starting index n, and the gap is asymptotic to n. We also determine the gap asymptotically for positive inverse-power perturbations with exponent between one and three, and show that for exponent at least three the gap is eventually at most one.",
+  "summary": "The gap theorem and its asymptotic consequences have written proofs. The all-index quadratic inequality combines an analytic proof for starting primes at least 1,000 and integer bounds below 1,000. The Lean declaration BeriZelinskyQuestion6.result establishes divergence to +∞.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/0778ee30d280e7c3fe1478be86326ce6d4ca4168/D5/S3/Arith/Abundancy/BeriZelinskyQuestion6.lean#L896"
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71034,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3f13ecaf92b1ed8d354c44915906bfc2e9055827b7333cc50d787547872cba0a",
+      "sha256": "3f13ecaf92b1ed8d354c44915906bfc2e9055827b7333cc50d787547872cba0a"
+    },
+    "source": {
+      "bytes": 7960,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7bc8c1f73cb1287042a0c60a7a861ec0813bb193071008fb170c9c81f20f645f",
+      "sha256": "7bc8c1f73cb1287042a0c60a7a861ec0813bb193071008fb170c9c81f20f645f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Beri and Zelinsky's Questions 5 and 6 (arXiv:2505.08160v2, §2, p. 8): the Norton threshold length exceeds the Kalita–Saikia length for every starting index n, and the gap is asymptotic to n. We also determine the gap asymptotically for positive inverse-power perturbations with exponent between one and three, and show that for exponent at least three the gap is eventually at most one.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "0778ee30d280e7c3fe1478be86326ce6d4ca4168",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/0778ee30d280e7c3fe1478be86326ce6d4ca4168/D5/S3/Arith/Abundancy/BeriZelinskyQuestion6.lean#L896"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71034,
+      "sha256": "3f13ecaf92b1ed8d354c44915906bfc2e9055827b7333cc50d787547872cba0a",
+      "url": "/api/v1/collected-papers/norton-threshold-differences/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-30T16:46:57.882096270Z",
+    "record": "norton-threshold-differences",
+    "repository_name": "norton-threshold-differences",
+    "source": {
+      "bytes": 7960,
+      "sha256": "7bc8c1f73cb1287042a0c60a7a861ec0813bb193071008fb170c9c81f20f645f",
+      "url": "/api/v1/collected-papers/norton-threshold-differences/files/source?version=2"
+    },
+    "title": "Beri and Zelinsky's questions on the Norton and Kalita–Saikia thresholds",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-30T16:46:57.882096270Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "norton-threshold-differences"
+  }
+}
